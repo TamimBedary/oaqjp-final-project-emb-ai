@@ -9,7 +9,7 @@ def emotion_detector(text_to_analyze):
 
     return response.text
 
-def get_emotion(text_response):
+def get_emotions(text_response):
     json_response = json.loads(text_response)
     dict_emotions = json_response["emotionPredictions"][0]["emotion"]
     dominant_emotion = max(dict_emotions, key = dict_emotions.get )
